@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordGame", "WordGame\WordGame.csproj", "{4E44F895-80A8-4E88-A449-E4055E37760D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E44F895-80A8-4E88-A449-E4055E37760D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E44F895-80A8-4E88-A449-E4055E37760D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E44F895-80A8-4E88-A449-E4055E37760D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E44F895-80A8-4E88-A449-E4055E37760D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D7ADE5E-0CE0-431C-8577-3A4321DAB9AF}
+	EndGlobalSection
+EndGlobal

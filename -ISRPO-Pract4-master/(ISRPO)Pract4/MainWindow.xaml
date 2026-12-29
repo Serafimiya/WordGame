@@ -1,0 +1,45 @@
+﻿<Window x:Class="_ISRPO_Pract4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_ISRPO_Pract4"
+        mc:Ignorable="d"
+        Title="Фракталы" Height="600" Width="800" MinWidth="400" MinHeight="300" SizeChanged="Window_SizeChanged">
+    
+    <Grid Background="LightPink">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Панель управления -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="10">
+            <!-- Выбор фрактала -->
+            <ComboBox x:Name="fractalComboBox" Width="150" Margin="5"
+                      SelectionChanged="FractalComboBox_SelectionChanged"/>
+
+            <!-- Количество итераций -->
+            <TextBlock Text="Итерации:" VerticalAlignment="Center" Margin="10,0,5,0"/>
+            <TextBox x:Name="iterationsTextBox" Width="50" Margin="5" 
+                     TextChanged="IterationsTextBox_TextChanged"/>
+
+            <!-- Кнопки выбора цвета -->
+            <Button x:Name="startColorButton" Content="Начальный цвет" Width="100" Margin="5"
+                    Click="StartColorButton_Click"/>
+            <Button x:Name="endColorButton" Content="Конечный цвет" Width="100" Margin="5"
+                    Click="EndColorButton_Click"/>
+
+            <!-- Панель расстояния для множества Кантора (изначально скрыта) -->
+            <StackPanel x:Name="cantorDistancePanel" Orientation="Horizontal" 
+                       Visibility="Collapsed" Margin="10,0,0,0">
+                <TextBlock Text="Расстояние:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <TextBox x:Name="distanceTextBox" Width="50" Margin="5" 
+                         KeyDown="DistanceTextBox_KeyDown"/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Область для рисования фракталов -->
+        <Canvas x:Name="fractalCanvas" Grid.Row="1" Background="White" Margin="10"/>
+    </Grid>
+</Window>
